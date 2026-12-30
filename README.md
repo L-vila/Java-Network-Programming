@@ -1,5 +1,9 @@
 # UDP file-sharing prototype
 
+**Archived coursework · No active development**
+
+This prototype demonstrates UDP messaging and role selection. It does not support reliable end-to-end file transfers.
+
 A JavaFX experiment with seeder and leecher roles, datagram messages and local file lists. Select 1 or 2 in the console at startup.
 
 ## Setup
